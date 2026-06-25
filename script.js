@@ -58,3 +58,13 @@ const intro =
 `My name is ${My_details.Name}. I completed my ${My_details.course}  at ${My_details.college} with a foundation in ${My_details.course} where I maintain a CGPA of ${My_details.cgpa}.With hands-on internship experience in full-stack web and mobile app development, my focus is on writing clean, maintainable code following the DRY principle, and I am eager to contribute as a Software Full Stack Developer.
 `
 ``
+
+
+
+
+
+
+
+
+
+
